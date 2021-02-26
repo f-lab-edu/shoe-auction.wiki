@@ -1,5 +1,5 @@
 #### USER API GUIDE 
-Spring rest docs을 이용한 문서 자동화를 진행하였습니다.
+Spring rest docs을 이용한 문서 자동화를 진행하였습니다.  
 [Shoe-auction api guide]()
 
 
