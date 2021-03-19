@@ -24,3 +24,6 @@
 - [BRAND]()
 - [PRODUCT]()
 
+## Jenkins server
+http://101.101.219.107:18080/
+
