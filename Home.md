@@ -17,13 +17,16 @@
 
 
 
-## Business Logic
+## API 목록
 
-- [USER](https://github.com/f-lab-edu/shoe-auction/wiki/USECASE-:-USER)
+✅ [USER](https://github.com/f-lab-edu/shoe-auction/wiki/USECASE-:-USER)  
+✅ [ADMIN]()  
+✅ [BRAND]()  
+✅ [PRODUCT]()  
+✅ [Trade]()  
+✅ [Shipping]()  
+✅ [Payment]()
 
-- [BRAND]()
-- [PRODUCT]()
-
-## Jenkins server
+## Jenkins 
 http://101.101.219.107:18080/
 
