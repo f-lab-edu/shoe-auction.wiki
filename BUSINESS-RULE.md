@@ -8,7 +8,7 @@
 3. User Level은 `UNAUTH`, `AUTH`, `ADMIN` 총 3가지가 존재하며, 초기 Level은 UNAUTH 이며 이메일 링크 인증을 진행하면 AUTH로 변경된다.
 4. User Status는 `BAN`, `NORMAL` 총 2가지가 존재하며, 관리자에 의해 블록 처리된 사용자는 BAN으로 변경된다.
 
---
+---
 
 - **회원가입**
   - 이메일/닉네임/비밀번호/휴대폰 번호를 입력받는다.
