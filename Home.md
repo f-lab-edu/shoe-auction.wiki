@@ -21,7 +21,6 @@
 
 ✅ [USER](https://github.com/f-lab-edu/shoe-auction/wiki/USECASE-:-USER)  
 ✅ [ADMIN]()  
-✅ [CART]()  
 ✅ [BRAND]()  
 ✅ [PRODUCT]()  
 ✅ [Trade]()  
