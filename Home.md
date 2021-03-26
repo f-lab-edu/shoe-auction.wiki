@@ -18,7 +18,7 @@
 
 
 ## Usecase
-[Usecase 바로가기]()
+[Usecase 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/USECASE)
 
 
 ## Jenkins 
