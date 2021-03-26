@@ -1,4 +1,4 @@
-## 👨‍🎓 Shoe-auction Business Rule
+# 👨‍🎓 Shoe-auction Business Rule
 ## ✅ User
 
 ### **USER 공통 사항**
