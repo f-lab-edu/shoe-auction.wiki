@@ -17,15 +17,9 @@
 
 
 
-## API 목록
+## Usecase
+[Usecase 바로가기]()
 
-✅ [USER](https://github.com/f-lab-edu/shoe-auction/wiki/USECASE-:-USER)  
-✅ [ADMIN]()  
-✅ [BRAND]()  
-✅ [PRODUCT]()  
-✅ [Trade]()  
-✅ [Shipping]()  
-✅ [Payment]()
 
 ## Jenkins 
 http://101.101.219.107:18080/
