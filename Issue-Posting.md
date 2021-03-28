@@ -21,4 +21,7 @@ https://1-7171771.tistory.com/139
 **📄 Redis를 이용한 글로벌 캐싱 적용하기**
 
 https://kerobero.tistory.com/35  
-  
+
+**📄 AWS Lambda를 이용한 서버리스 이미지 리사이징 적용하기**
+
+https://kerobero.tistory.com/36
