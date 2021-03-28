@@ -1,0 +1,26 @@
+# Process Posting
+
+**회원가입시 필요한 인증번호 관리**
+
+https://1-7171771.tistory.com/141  
+  
+**커스텀 어노테이션으로 로그인 확인과 현재 로그인된 사용자 정보 불러오기**
+
+https://1-7171771.tistory.com/130  
+  
+**권한 설정을 통한 특정 리소스 접근 제한하기** 
+
+https://1-7171771.tistory.com/132  
+  
+**프로젝트에 Spring Rest Docs 적용하기**
+
+https://1-7171771.tistory.com/137  
+  
+**카트(위시리스트) 구현시 연관관계 매핑에 대한 고찰**
+
+https://1-7171771.tistory.com/139  
+  
+**Redis를 이용한 글로벌 캐싱 적용하기**
+
+https://kerobero.tistory.com/35  
+  
