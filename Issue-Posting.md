@@ -28,4 +28,4 @@ https://kerobero.tistory.com/36
 
 **📄 스프링 부트 기본 로거인 Logbag에서 Log4j2로 변경하기**
 
-https://kerobero.tistory.com/36
+https://kerobero.tistory.com/37
