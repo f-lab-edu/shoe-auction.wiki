@@ -14,4 +14,4 @@
 [Issue Posting 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/Issue-Posting)
 
 ## Jenkins 
-[Jenkins 링크](http://101.101.219.107:18080/)
+[Jenkins 링크](http://115.85.183.173:18080/)
