@@ -16,7 +16,12 @@ https://1-7171771.tistory.com/137
   
 **📄 카트(위시리스트) 구현시 연관관계 매핑에 대한 고찰**
 
-https://1-7171771.tistory.com/139  
+https://1-7171771.tistory.com/139 
+  
+**📄 Redis 캐시 저장소와 세션 저장소 분리하기**
+
+https://1-7171771.tistory.com/144
+
   
 **📄 Redis를 이용한 글로벌 캐싱 적용하기**
 
