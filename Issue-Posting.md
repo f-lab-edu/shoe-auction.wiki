@@ -23,6 +23,11 @@ https://1-7171771.tistory.com/139
 https://1-7171771.tistory.com/144
 
   
+**📄 [JPA] 불필요한 쿼리를 줄여 애플리케이션 성능 개선하기**
+
+https://1-7171771.tistory.com/145
+
+  
 **📄 Redis를 이용한 글로벌 캐싱 적용하기**
 
 https://kerobero.tistory.com/35  
