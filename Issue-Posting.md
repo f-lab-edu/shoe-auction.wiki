@@ -25,20 +25,15 @@
 [**📄 Redis를 이용한 글로벌 캐싱 적용하기**](https://kerobero.tistory.com/35)
  
 
-**📄 AWS Lambda를 이용한 서버리스 이미지 리사이징 적용하기**
-
-https://kerobero.tistory.com/36
-
-**📄 스프링 부트 기본 로거인 Logbag에서 Log4j2로 변경하기**
-
-https://kerobero.tistory.com/37
+[**📄 AWS Lambda를 이용한 서버리스 이미지 리사이징 적용하기**](https://kerobero.tistory.com/36)
 
 
-**📄 FCM을 이용한 web Push 구현하기**
-
-https://kerobero.tistory.com/38
+[**📄 스프링 부트 기본 로거인 Logbag에서 Log4j2로 변경하기**](https://kerobero.tistory.com/37)
 
 
-**📄 Mysql Replication - read / write에 따른 부하 분산 처리**
+[**📄 FCM을 이용한 web Push 구현하기**](https://kerobero.tistory.com/38)
 
-https://kerobero.tistory.com/39
+
+[**📄 Mysql Replication - read / write에 따른 부하 분산 처리**](https://kerobero.tistory.com/39)
+
+
