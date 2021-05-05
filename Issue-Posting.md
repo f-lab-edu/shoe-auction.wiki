@@ -41,7 +41,7 @@ https://kerobero.tistory.com/36
 https://kerobero.tistory.com/37
 
 
-**📄 FCM을 이용한 web Push 구현하기*
+**📄 FCM을 이용한 web Push 구현하기**
 
 https://kerobero.tistory.com/38
 
