@@ -1,3 +1,6 @@
+[**📄 NCP 서버 2대를 띄어 MySQL Master/Salve 구성하기**](https://1-7171771.tistory.com/151)
+
+
 **📄 회원가입시 필요한 인증번호 관리**
 
 https://1-7171771.tistory.com/141  
@@ -46,6 +49,6 @@ https://kerobero.tistory.com/37
 https://kerobero.tistory.com/38
 
 
-**📄 Mysql Replication 설정**
+**📄 Mysql Replication - read / write에 따른 부하 분산 처리**
 
 https://kerobero.tistory.com/39
