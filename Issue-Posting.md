@@ -46,6 +46,6 @@ https://kerobero.tistory.com/37
 https://kerobero.tistory.com/38
 
 
-**📄 Mysql Replication 설정 **
+**📄 Mysql Replication 설정**
 
 https://kerobero.tistory.com/39
