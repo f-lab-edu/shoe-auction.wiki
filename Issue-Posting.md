@@ -1,4 +1,4 @@
-[**📄 NCP 서버 2대를 띄어 MySQL Master/Salve 구성하기**](https://1-7171771.tistory.com/151)
+[**📄 서버 2대를 띄어 직접 MySQL Master/Salve 구성하기**](https://1-7171771.tistory.com/151)
 
 
 [**📄 회원가입시 필요한 인증번호 관리**](https://1-7171771.tistory.com/141)
