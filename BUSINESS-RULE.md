@@ -46,6 +46,8 @@
   - UserLevel, Ban 여부, Email로 회원을 검색할 수 있다.
 - **회원 블럭(정지) 기능**
   - 회원을 블럭(정지) 시킬 수 있다.
+- **모든 Trade 조회**
+  - Trade ID 또는 Trade Status 별로 Trade를 조회한다.
 
 ---
 
