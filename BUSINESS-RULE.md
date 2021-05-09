@@ -95,7 +95,8 @@
 
 ### **Trade 공통 사항**
 1. Trade는 Product와 밀접한 관계를 맺고 있다. 따라서 Trade가 추가되거나, 삭제되었을 경우 DB와 캐시 저장소의 데이터 일관성을 맞추기 위하여 캐싱되었던 값의 refresh를 실행한다.
-
+2. Trade 진행 과정에서  Inspection(검수)와 Delivery(배송)이 함께 진행된다.
+3. Trade 진행 과정별로 Status가 변경된다.
 ----
 
 - 판매/구매 입찰 등록을 위한 리소스
@@ -109,11 +110,19 @@
   - 구매 물품에 대한 입찰 등록을 할 수 있다.
 - 즉시 판매 / 즉시 구매
   - 다른 사용자의 입찰에 대한 즉시 판매, 즉시 구매를 할 수 있다.
-
 - Trade 삭제 
   - 등록한 판매 / 구매 입찰을 삭제할 수 있다.
 - Trade 수정
   - 등록한 판매 / 구매 입찰을 수정할 수 있다.
+- Trade 진행 상태에 따른 상태 변화
+-PRE_CONCLUSION: 거래 체결 대기 (거래 체결과 동시에 결제까지 완료)  
+  - PRE_SELLER_SHIPMENT: 판매자 발송 대기  
+  - PRE_WAREHOUSING: 입고 대기(판매자 -> 회사)  
+  - PRE_INSPECTION: 검수 대기  
+  - PRE_SHIPMENT: 구매자 발송 대기  
+  - SHIPPING: 배송중(회사 -> 구매자)  
+  - TRADE_COMPLETE: 거래 완료  
+  - CANCEL: 취소(판매자가 기간 내 상품 미발송 및 검수 탈락)  
 
 ----
 
@@ -136,9 +145,6 @@
   - 포인트가 부족하면 구매 입찰을 등록할 수 없다.
 
 ----
-## ✅ Delivery  
-~ ing  
-----
-## ✅ Inspection  
-~ ing  
+## ✅ / Inspection  
+  
 ----
