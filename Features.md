@@ -1,4 +1,4 @@
-# 👨‍🎓 Shoe-auction Business Rule
+# 👨‍🎓 Shoe-auction Features
 
 ## ✅ User
 
