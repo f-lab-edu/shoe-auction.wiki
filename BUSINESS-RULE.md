@@ -154,3 +154,30 @@
   - 포인트가 부족하면 구매 입찰을 등록할 수 없다.
 
 ----
+
+## 🔑 주요 서비스 처리 과정
+### 1. 판매 입찰 / 구매 입찰
+![1 입찰](https://user-images.githubusercontent.com/39195377/119165979-10d3a300-ba99-11eb-9002-afadf854379e.PNG)
+- 회원가입과 로그인을 진행합니다.
+- 판매 또는 구매를 원하는 상품을 검색합니다.
+- 판매 입찰 또는 구매 입찰을 등록합니다.
+
+---
+
+### 2. 판매 과정
+![2  판매 과정](https://user-images.githubusercontent.com/39195377/119165984-129d6680-ba99-11eb-9bbf-5ff8b04ebe24.PNG)
+- 판매 입찰 등록한 물품이 판매되면 Shoe-auction으로 판매 물품을 발송합니다. `TradeStatus`가 **PRE_SELLER_SHIPMENT**로 변경됩니다.
+- 발송 후 발송정보 (운송장 번호 / 택배사)를 등록하면 `TradeStatus`가 **PRE_WAREHOUSING**로 변경됩니다.
+- 발송하신 상품이 Shoe-auction에 도착하면 `TradeStatus`가 **PRE_INSPECTION**로 변경됩니다.
+- 검수에 합격하면 `TradeStatus`가 **TRADE_COMPLETE**로 변경되고 판매 대금이 포인트로 지급됩니다.
+- 검수에 불합격하면 `TradeStatus`가 **CANCEL**로 변경되고 CANCEL 사유와 반송된 물품의 운송장 정보가 등록됩니다.
+
+---
+
+### 3. 구매 과정
+![3  구매 과정](https://user-images.githubusercontent.com/39195377/119165987-1335fd00-ba99-11eb-8ea6-6ca706abf8df.PNG)
+- 충전해둔 포인트로 원하는 물품을 구매합니다.
+- 판매자가 물품을 발송 후, 검수에 합격하면 `TradeStatus`가 **SHIPPING**으로 변경됩니다.
+- 판매자가 발송한 물품이 검수에 불합격하면 `TradeStatus`가 **CANCLE**로 변경되고, 구매 대금은 즉시 포인트로 환불됩니다.
+
+
