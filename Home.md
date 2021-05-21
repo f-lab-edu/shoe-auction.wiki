@@ -19,5 +19,3 @@
 ## Jenkins (CD/CI)
 [Jenkins 바로가기](http://101.101.210.180:18080/)
 
-## API Guide 
-[API 설명서 바로가기 - 서버 배포 후 수정]()
