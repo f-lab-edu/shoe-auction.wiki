@@ -7,11 +7,14 @@
 ## ERD
 [ERD 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/ERD)
 
-## Usecase
+## Usecase : 구현 기능 사전 설계
 [Usecase 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/USECASE)
+
+## Features : 최종 구현 기능
+[Features 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/Features)
 
 ## Issue Posting
 [Issue Posting 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/Issue-Posting)
 
-## Jenkins 
+## Jenkins (CD/CI)
 [Jenkins 링크](http://101.101.210.180:18080/)
