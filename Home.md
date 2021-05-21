@@ -17,4 +17,7 @@
 [Issue Posting 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/Issue-Posting)
 
 ## Jenkins (CD/CI)
-[Jenkins 링크](http://101.101.210.180:18080/)
+[Jenkins 바로가기](http://101.101.210.180:18080/)
+
+## API Guide 
+[API 설명서 바로가기 - 서버 배포 후 수정]()
