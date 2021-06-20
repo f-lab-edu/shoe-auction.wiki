@@ -23,6 +23,6 @@
 [Technology used 바로가기](https://github.com/f-lab-edu/shoe-auction/wiki/5.-Technology-used)
 ## Jenkins (CD/CI)
 ~~[Jenkins 바로가기](http://101.101.210.180:18080/)~~
--> 2021-06-20 서버 close
+  -> 2021-06-20 서버 close
 
 
